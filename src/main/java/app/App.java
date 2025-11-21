@@ -1,4 +1,4 @@
-// Module 1 - Numeric Application 
+// Module 2 - Cloud Contact Manager project
 // Author: Gabriela Rivera
 // Date: 20/11/2025
 
